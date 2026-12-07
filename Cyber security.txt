@@ -1,0 +1,93 @@
+Cyber security
+Sep - 1, 2, 3, 4, 7, 8, 9, 10, 11, 15, 16, 17, 23, 24, 25, 29, 30
+
+oct - 1, 2, 5, 6, 8, 9, 13, 14, 15, 19, 21, 23, 24, 27, 28, 29, 30,
+
+Nov - 3, 4, 5, 6,
+
+Vulnerability: Security loopholes
+ransomware: Malicious software that is designed to threat /damage device and take fuul or limited access of the system to theft/ fraud
+Malware:
+Hacker:
+The 1st stage of an Hacker is called Reconnaissance/Foot Printing/Information gathering.
+
+Open or closed Ports, domain details, line of business, profiles, losses, social media accounts, email ids, employee names, company details, public ips, etc.
+
+Hacking Operating systems Types:
+Kali Linux
+Parrot security OS
+Security Onion OS
+Web Samurai OS
+Matriux OS
+Pentoo
+Blackbuntu OS
+Bugtraq OS
+Anonumous OS
+
+
+TOR browser
+
+Teams in Cyber security
+Read Team - test the security loopholes (VAPT, VM)
+Blue Team - the one we takes the preventive major (SOC, dlp, grc, cloud security, iam, firewall team, endpoint security, email security)
+Purple Team: Leads, Managers who Manages the red and blue teams
+
+Offensive Activity: Attacking the network
+Defensive Activity: Taking the preventive measures from attack.
+
+Types of Hackers:
+Black Hat
+White Hat
+Gray Hat
+Sneakers or Free lancers -
+Govt sponsored hackers
+Hacktivist Groups - The one who spread the fake news on social media. fake new about a company, religion, political etc.
+Script Kiddies: Basic hackers, who perform basic hacking activities.
+Cyber Terrorist:
+Types of APT groups:
+APT - Advanced Persistent Threat
+
+Russian Apt Groups:
+APT 28: Fancy Bear - Political & Military Espionage
+APT 29: Cozy Bear - Stealth intelligence operations
+Sandworm: Target Infrastructure attacks
+
+Chinese APT Groups
+APT41 -
+APT10
+
+Iranian APT groups
+APT33 - Aerospace and Energy
+APT34 Middle EAST espionage
+
+Indian APT
+Dropping Elephant
+Viceroy Tiger
+Dark Basin
+
+http://www.insecam.org/  - hacked cameras
+
+Information Security has 3 mail pillars
+CIA - Confidentiality, Integrity, Availability
+
+Confidentiality - data should shared on to authorised persons
+Integrity - should not be pampered, modified or deleted.
+Availability - Make sure that all are required systems, network or data up and running all the time.
+
+Vulnerability - Weakness in system/software
+Exploit - Piece of malicious programming code/file to hack the system/software.
+Payload - It is an action intended by hacker to perform spreading virus, stealing the data or deleting the data.
+Threat
+Risk
+
+Stages of hacker
+1st stage: Foot printing or Information gathering
+2nd stage: Scanning
+Scanning: it set of procedure for identify host, domain and services in a network.
+Hacker will identify the server and check what ports are open/close, get the version, use the security loopholes and exploit the open ports and get it into the system.
+Identify the list of ports, devices, protocols, domains, pubic ip,s etc they will do the scanning.
+
+3 types of scanning
+Network Scanning:
+Port Scanning
+Vulnerability Scanning
